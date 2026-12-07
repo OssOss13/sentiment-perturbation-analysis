@@ -7,3 +7,5 @@ nbformat
 ipython
 matplotlib
 seaborn
+scikit-learn
+captum

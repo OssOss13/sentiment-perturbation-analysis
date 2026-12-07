@@ -15,6 +15,11 @@
             "first_name": "Maral",
             "last_name": " Mahshikian",
             "workload": 0.33
+        },
+        {
+            "first_name": "Ghaid",
+            "last_name": "Gattas",
+            "workload": 0.0
         }
     ]
 } 
